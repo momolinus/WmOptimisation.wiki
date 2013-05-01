@@ -9,7 +9,7 @@ Die Changesets der Jahre 2010 bis 2012 wurden für die User roald-linus und whee
 | maximal Fläche, in °*° | 3,864e-02      |   37850,00 | 979555 x |
 | Median der Flächen > 0, in °*°| 4,250e-06      | 54,93 |12924706 x |
 
-Die Bereiche, die der wheelchair_visitor also in einem Changeset verändert, sind also im Media 12924706 mal größer, als die Bereiche die der menschliche User roald-linus in den gleichen Jahren bearbeitet.
+Die Bereiche, die der wheelchair_visitor also in einem Changeset verändert, sind also im Median 12924706 mal größer, als die Bereiche die der menschliche User roald-linus in den gleichen Jahren bearbeitet.
 
 ## Mai 2013
 ein Code-Skelett für eine Optimierung der Changeset-Generieung ist implementiert
