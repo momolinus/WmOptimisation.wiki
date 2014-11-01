@@ -2,6 +2,14 @@
 * alle Changesets des Users wheelchair_visitor aus dem Jahr 2010
 * alle Changesets des Users roald-linus aus dem Jahr 2011
 
+# Beschreibung der Changesets
+
+Mit der Methode org.athmis.wmoptimisation.analyse.InspectChangeSets.contentToTable(..) lassen sich zip-Dateien, die Changesets und deren geänderte Ways und NOdes enthalten, in Tabellen umwandeln. Dies Tabellen wurden mit dem Statistik-Programm R untersucht.
+
+## wheelchair_visitor (2010)
+
+
+
 ## Speichern der Changesets
 
 Changeset werden mit der Klasse org.athmis.wmoptimisation.fetch_changesets.FetchingChangeSetsToolbox gespeichert.
