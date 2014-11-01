@@ -1,11 +1,15 @@
 # Untersuchte Datensätze
 * alle Changesets des Users wheelchair_visitor aus dem Jahr 2010
 * alle Changesets des Users roald-linus aus dem Jahr 2011
+
 ## Speichern der Changesets
+
 Changeset werden mit der Klasse org.athmis.wmoptimisation.fetch_changesets.FetchingChangeSetsToolbox gespeichert.
 
 Zuerst werden die Changesets mit der Methode FetchingChangeSetsToolbox.fetchChanges(..) abgefragt, danach werden die geänderten Ways und Nodes der Changesets mit der Methode FetchingChangeSetsToolbox.storeWithContent(..) abgefragt und in einer zip-Datei gespeichert.
+
 ### Struktur der zip-Datei
+
 Changesets werden in xml-Dateien gespeichert, die als Namen die id des Changesets haben, z.B. 728314.xml
 
 Die geänderten Ways und Nodes eines Changesets werden in einer xml-Datei gespeichert, die als Namen die id des Changesets haben und als Namens-Suffix "_content", z.B. 728314_content.xml
