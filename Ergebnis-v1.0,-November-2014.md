@@ -29,10 +29,9 @@ Der Algorithmus "area guard (0.0073)" reduziert die durchschnittliche Fläche au
 
 # Schlussfolgerung
 
-Vermutlich könnten man den Algorithmus so verwenden. Ob die erhöhte Anzahl der Changesets akzeptabel ist, muss man diskutieren.
+Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der Changesets akzeptabel ist, muss man diskutieren.
 
 ## weitere Simulationen
 
-Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
-
-Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass dessen Größe die Grenze überschreitet. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
+* Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
+* Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass dessen Größe die Grenze überschreitet. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
