@@ -1,6 +1,6 @@
 ## Dezember 2014
 
-Der Optimierungs-Algorithmus "area gurad (0.00073)" wurde .
+Der Optimierungs-Algorithmus "area gurad (0.00073)" wurde [veröffentlicht](https://github.com/momolinus/WmOptimisation/wiki/Ergebnis-v1.0,-November-2014).
 
 ## Mai 2013
 
