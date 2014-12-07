@@ -36,6 +36,10 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 * Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
 * Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass festgelegte Fläche überschritten. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
 
+# offene Frage
+
+Kann die Wheelmap selber diesen Algorithmus implementieren, kann sie also was vergleichbares zu der Klasse [AreaGuard](https://github.com/momolinus/WmOptimisation/blob/v1.1/Wheelmap%20Optimisation/src/org/athmis/wmoptimisation/algorithm/areaguard/AreaGuard.java) auf ihrem Server realisieren und dazu die [OSM API v0.6](http://wiki.openstreetmap.org/wiki/API_v0.6) verwenden.
+
 # weitere Beschreibung der Datensätze
 
 | | original wheelchair_visitor | wheelchair_visitor optimiert mit "area guard (0.0073)" | original roald-linus | 
