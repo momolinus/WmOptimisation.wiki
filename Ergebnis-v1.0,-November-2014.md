@@ -11,7 +11,7 @@ Die Algorithmen "simple" und "minimize area (1)" werden nicht weiter beschrieben
 
 Dieser Algorithmus erzeugt Changesets nach folgender Regel:
 
-**Wenn** das Changeset mit dem (neuen) Change **größer als 0.0073 °x° ist**, **dann erzeuge ein neues Changeset** und verwende ab sofort dieses
+**Wenn** das Changeset mit dem (neuen) Change **größer als 0.0073 °x° ist**, **dann erzeuge ein neues Changeset** und verwende ab sofort dieses.
 
 ## Ergebnisse für "area guard (0.0073)"
 
@@ -22,25 +22,17 @@ Betrachtet werden nur die Changesets, die mehr als 1 Change haben. Changesets, d
 | Anzahl Changesets | 258 | 2642 |
 | durchschnittliche Fläche der Changesets | 4.798549e+02 | 8.40789e-06 |
 | durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 3.9 |
-# Beschreibung der Changesets
 
-Mit der Methode org.athmis.wmoptimisation.analyse.InspectChangeSets.contentToTable(..) lassen sich zip-Dateien, die Changesets und deren geänderte Ways und NOdes enthalten, in Tabellen umwandeln. Dies Tabellen wurden mit dem Statistik-Programm R untersucht.
+# Zusammenfassung
 
-| User (Jahr) | Anzahl Changesets | Anzahl Changeset mit nur einer Änderung | in % | Durchschnitt der Flächen (>0) in °x° |
-|:--- | ---:| ---:| ---:| ---:|
-| wheelchair_visitor | 1298 | 1041 | 80,2 % | 9.537948e+01 |
-| roald-linus (2011) | 52 | 11 | 21,2 % | 9.947330e-05 |
+Der Algorithmus "area guard (0.0073)" reduziert die durchschnittliche Fläche auf etwa 1/60000000 erhöht dabei die Anzahl der Changesets um das 50-fache.
 
+# Schlussfolgerung
 
+Vermutlich könnten man den Algorithmus so verwenden. Ob die erhöhte Anzahl der Changesets akzeptabel ist, muss man diskutieren.
 
-# Speichern der Changesets
+## weitere Simulationen
 
-Changeset werden mit der Klasse org.athmis.wmoptimisation.fetch_changesets.FetchingChangeSetsToolbox gespeichert.
+Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
 
-Zuerst werden die Changesets mit der Methode FetchingChangeSetsToolbox.fetchChanges(..) abgefragt, danach werden die geänderten Ways und Nodes der Changesets mit der Methode FetchingChangeSetsToolbox.storeWithContent(..) abgefragt und in einer zip-Datei gespeichert.
-
-## Struktur der zip-Datei
-
-Changesets werden in xml-Dateien gespeichert, die als Namen die id des Changesets haben, z.B. 728314.xml
-
-Die geänderten Ways und Nodes eines Changesets werden in einer xml-Datei gespeichert, die als Namen die id des Changesets haben und als Namens-Suffix "_content", z.B. 728314_content.xml
+Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass dessen Größe die Grenze überschreitet. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
