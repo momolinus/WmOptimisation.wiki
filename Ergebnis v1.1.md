@@ -25,7 +25,7 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 
 # Zusammenfassung
 
-Der Algorithmus "area guard (0.0073)" reduziert die durchschnittliche Fläche auf etwa 1/60000000 erhöht dabei die Anzahl der Changesets um das 50-fache.
+Der Algorithmus "area guard (0.0073)" reduziert die durchschnittliche Fläche auf etwa 1/60000000 erhöht dabei die Anzahl der Changesets um das 12-fache.
 
 # Schlussfolgerung
 
