@@ -35,3 +35,14 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 
 * Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
 * Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass festgelegte Fläche überschritten. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
+
+# weitere Beschreibung der Datensätze
+
+| | original wheelchair_visitor | wheelchair_visitor optimiert mit "area guard (0.0073)" | original roald-linus | 
+|:--- | ---:| ---:| ---:|
+| Anzahl Changesets | 1298 | 5874 | 52 |
+| Anzahl Changesets ohne Change | 140 | 0 | 0
+| Anzahl Changesets mit 1x Change | 901 | 3136 | 11 |
+| Anzahl Changesets mit > 1x Change | 257| 2738 | 41 |
+
+![Boxplots Area](http://marcusbleil.de/m/boxplots.png)
