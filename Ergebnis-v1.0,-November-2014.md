@@ -45,7 +45,7 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 | Anzahl Changesets mit 1x Change | 901 | 3136 | 11 |
 | Anzahl Changesets mit > 1x Change | 257| 2738 (2) | 41 |
 
-(1),(2) Es kann Changesets geben, die mehr als 1 Chnage haben, aber deren Fläche trotzdem 0 ist. Innerhalb eines Changesets kann eine Node mehrfach geändert worden sein.
+(1),(2) Es kann Changesets geben, die mehr als 1 Change haben, aber deren Fläche trotzdem 0 ist. Innerhalb eines Changesets kann eine Node mehrfach geändert worden sein.
 
 ![Boxplots Area](http://marcusbleil.de/m/boxplots.png)
 
