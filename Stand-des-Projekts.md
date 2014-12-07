@@ -1,6 +1,7 @@
 ## Dezember 2014
 
-Der Optimierungs-Algorithmus "area gurad (0.00073)" wurde veröffentlicht.
+Der Optimierungs-Algorithmus "area gurad (0.00073)" wurde .
+
 ## Mai 2013
 
 ein Code-Skelett für eine Optimierung der Changeset-Generieung ist implementiert
