@@ -15,7 +15,7 @@ Dieser Algorithmus erzeugt Changesets nach folgender Regel:
 
 ## Ergebnisse für "area guard (0.0073)"
 
-Betrachtet werden nur die Changesets, die mehr als 1 Change haben. Changesets, die 1 oder weniger Changes haben, haben keine Ausdehnung (oder Fläche). Bei diesem Optimierungs-Projekt geht es aber darum, die Fläche der Changesets zu verringern.
+Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei diesem Optimierungs-Projekt darum, die Fläche der Changesets zu verringern.
 
 | | original wheelchair_visitor | optimiert mit "area guard (0.0073)" |
 |:--- | ---:| ---:|
