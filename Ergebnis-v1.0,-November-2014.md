@@ -46,3 +46,5 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 | Anzahl Changesets mit > 1x Change | 257| 2738 | 41 |
 
 ![Boxplots Area](http://marcusbleil.de/m/boxplots.png)
+
+[(Boxplots größer)](http://marcusbleil.de/m/boxplots.png)
