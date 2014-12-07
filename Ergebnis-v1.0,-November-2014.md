@@ -19,7 +19,7 @@ Betrachtet werden nur die Changesets, die mehr als 1 Change haben. Changesets, d
 
 | | original wheelchair_visitor | optimiert mit "area guard (0.0073)" |
 |:--- | ---:| ---:|
-| Anzahl Changesets | 258 | 2642 |
+| Anzahl Changesets | 258 | 2642 (1)|
 | durchschnittliche Fläche der Changesets | 4.798549e+02 | 8.40789e-06 |
 | durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 3.9 |
 
@@ -43,7 +43,9 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 | Anzahl Changesets | 1298 | 5874 | 52 |
 | Anzahl Changesets ohne Change | 140 | 0 | 0
 | Anzahl Changesets mit 1x Change | 901 | 3136 | 11 |
-| Anzahl Changesets mit > 1x Change | 257| 2738 | 41 |
+| Anzahl Changesets mit > 1x Change | 257| 2738 (2) | 41 |
+
+(1),(2) Es kann Changesets geben, die mehr als 1 Chnage haben, aber deren Fläche trotzdem 0 ist. Innerhalb eines Changesets kann eine Node mehrfach geändert worden sein.
 
 ![Boxplots Area](http://marcusbleil.de/m/boxplots.png)
 
