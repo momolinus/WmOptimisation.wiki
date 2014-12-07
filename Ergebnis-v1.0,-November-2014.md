@@ -11,7 +11,7 @@ Die Algorithmen "simple" und "minimize area (1)" werden nicht weiter beschrieben
 
 Dieser Algorithmus erzeugt Changesets nach folgender Regel:
 
-**Wenn** das Changeset mit dem (neuen) Change **größer als 0.0073 °x° ist**, **dann erzeuge ein neues Changeset** und verwende ab sofort dieses.
+**Wenn** das Changeset mit dem (neuen) Change **größer als 0.0073 °x° würde**, **dann erzeuge ein neues Changeset** und verwende ab sofort dieses.
 
 ## Ergebnisse für "area guard (0.0073)"
 
