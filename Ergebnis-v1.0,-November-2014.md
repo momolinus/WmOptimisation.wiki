@@ -34,4 +34,4 @@ Vermutlich könnte man den Algorithmus so verwenden. Ob die erhöhte Anzahl der 
 ## weitere Simulationen
 
 * Man könnte die Größe der Fläche variieren, die der Algorithmus als Grenze verwendet.
-* Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass dessen Größe die Grenze überschreitet. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
+* Man könnten den Algorithmus so modifizieren, dass er offene Changesets speichert und zusätzlich prüft, ob ein neuer Change in offenes Changeset passt, ohne dass festgelegte Fläche überschritten. Bisher schließt der Algorithmus das Changeset, sobald ein neuer Change nicht mehr "reinpasst".
