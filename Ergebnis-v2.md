@@ -1,5 +1,6 @@
 (Seite in Arbeit)
-## Struktogramm für AreaGuard2
+## Programmablaufplan für AreaGuard2
+
 
 Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei diesem Optimierungs-Projekt darum, die Fläche der Changesets zu verringern.
 
