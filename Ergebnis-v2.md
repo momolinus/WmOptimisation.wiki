@@ -1,7 +1,7 @@
 (Seite in Arbeit)
 ## Struktogramm für AreaGuard2
 
-| passt die neue Änderung in das aktuelle Changeset |
+| passt die neue Änderung | in das aktuelle Changeset? |
 | --- | --- |
 | ja | nein |
 
