@@ -1,7 +1,8 @@
 (Seite in Arbeit)
 ## Struktogramm für AreaGuard2
 
-{| border="1"Änderung 
+{| border="1"
+| colspan="2" Änderung 
 |-
 |ja
 |nein
