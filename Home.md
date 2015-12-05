@@ -1,7 +1,8 @@
 ## Projektbeschreibung
 Die [Wheelmap](http://wheelmap.org) ermöglicht es jedem, den [wheelchair tag](http://wiki.openstreetmap.org/wiki/DE:Key:wheelchair) in der OpenStreetMap (OSM) zu bearbeiten. Eine Bearbeitung muss in einem Changeset gespeichert werden, um sie in der OpenStreetMap-Datenbank speichern zu können. Ein solches Changeset fasst mehrere Änderungen zusammen und speichert den geografischen Bereich aller dieser Änderungen als Fläche.
 
-In der aktuellen Version der Wheelmap-API entstehen Changesets mit Flächen-Größen, die mehrere Kontinente umfassen können. Andere OSM-Mapper, die Änderungen in ihren Umgebungen beobachten, werden dadurch gestört: (Erklärung folgt)
+In der aktuellen Version der Wheelmap-API entstehen Changesets mit Flächen-Größen, die mehrere Kontinente umfassen können. Andere OSM-Mapper, die Änderungen in ihren Umgebungen beobachten, werden dadurch gestört (siehe https://github.com/sozialhelden/wheelmap/issues/29)
+
 ### Ziele des Projekts
 Es soll ein Algorithmus gefunden werden, mit dem die Wheelmap kleinere Changesets erzeugt.
 
