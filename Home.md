@@ -16,3 +16,4 @@ bisherige Ideen:
 
 ## Flächen-Wächter-Algorithmus
 
+![Programmablaufplan des Flächen-Wächter-Algorithmus](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
