@@ -34,3 +34,8 @@ bisherige Ideen:
 ![Programmablaufplan des Flächen-Wächter-Algorithmus](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
 Zu einem „unbestimmten“ Zeitpunkt (1) wird die Wheelmap – also das Wheelmap-Backend – gestartet.
+
+## Die geografische Größe eines Changesets
+Es genügt nicht, dass die (geografische) Fläche eines Changesets klein bleibt. Dann könnte es nämlich Flächen geben, die entweder extrem breit oder extrem hoch sind. Diese Flächen würde wieder riesige Gebiete einschließen und so die Mapper stören.
+
+Damit ein Changeset klein bleibt, muss geprüft werden, wie groß die größte Kante der Changeset-Fläche wird, wenn man eine neue Änderung hinzufügen würde.
