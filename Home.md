@@ -11,3 +11,8 @@ bisherige Ideen:
 * Changesets räumlich zusammenhängend
 * wenig Changesets gleichzeitig offen
 * geringst mögliche Anzahl von Changesets
+
+# Ergebnisse
+
+## Flächen-Wächter-Algorithmus
+
