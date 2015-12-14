@@ -29,11 +29,15 @@ bisherige Ideen:
 
 # Ergebnisse
 
-| | original wheelchair_visitor | optimiert mit "area guard (0.0073)" | optimiert mit "area guard2 (0.0073)" |
-|:--- | ---:| ---:| ---:|
-| Anzahl Changesets | 258 | 2642 | 2528
-| durchschnittliche Fläche der Changesets | 4.798549e+02 | 8.40789e-06 |  1.174308e-05 |
-| durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 3.9 | 4.5 |
+## Auswertung
+
+Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei diesem Optimierungs-Projekt darum, die Fläche der Changesets zu verringern.
+
+| | original wheelchair_visitor | optimiert mit Kantenlänge 0.00146°| optimiert mit Kantenlänge 0.0073° | optimiert mit Kantenlänge 0.0365° |
+|:--- | ---:| ---:| ---:| ---:|
+| Anzahl Changesets | 257 | 2932 | 2618 | 1880 |
+| durchschnittliche Fläche der Changesets | 4.798549e+02 | 4.649216e-07 | 1.172182e-05 |  0.0001408914 |
+| durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 2.9 | 4.5 | 6.8 |
 
 ## Flächen-Wächter-Algorithmus
 
