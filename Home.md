@@ -26,11 +26,11 @@ Es soll ein Algorithmus gefunden werden, mit dem die Wheelmap kleinere Changeset
 
 Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei diesem Optimierungs-Projekt darum, die Fläche der Changesets zu verringern. Changesets die eine Fläche <= 0 haben, sind entweder Changesets, die leer geblieben sind oder Changesets, die nur eine Änderung enthalten.
 
-| | original wheelchair_visitor | optimiert mit Kantenlänge 0.00146°| optimiert mit Kantenlänge 0.0073° | optimiert mit Kantenlänge 0.0365° |
-|:--- | ---:| ---:| ---:| ---:|
-| Anzahl Changesets | 257 | 2932 | 2618 | 1880 |
-| durchschnittliche Fläche der Changesets | 4.798549e+02 | 4.649216e-07 | 1.172182e-05 |  0.0001408914 |
-| durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 2.9 | 4.5 | 6.8 |
+| | original wheelchair_visitor | optimiert mit Kantenlänge 0.00146°| optimiert mit Kantenlänge 0.0073° | optimiert mit Kantenlänge 0.0365° | original roald-linus |
+|:--- | ---:| ---:| ---:| ---:| ---:|
+| Anzahl Changesets | 257 | 2932 | 2618 | 1880 | 27 |
+| durchschnittliche Fläche der Changesets | 4.798549e+02 | 4.649216e-07 | 1.172182e-05 |  0.0001408914 | |
+| durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 2.9 | 4.5 | 6.8 | |
 
 ## Flächen-Wächter-Algorithmus
 
