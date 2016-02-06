@@ -34,9 +34,21 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 
 ## Flächen-Wächter-Algorithmus
 
+Folgender Programmablaufplan stellt den Algorithmus dar, der als **"Flächen-Wächter"** implementiert ist.
+
 ![Programmablaufplan des Flächen-Wächter-Algorithmus](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
-Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/1.png) wird die Wheelmap – also das Wheelmap-Backend – gestartet.
+Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/1.png) wird die Wheelmap gestartet.
+
+Sobald eine User eine Änderung eines Wheelchair-Status macht - also die Wheelmap benutzt -, bekommt der Flächen-Wächter ein Nachricht (2). Der Flächen-Wächter hat immer eine Liste mit Changesets, die er benutzen kann, um neue Änderungen zu speichern. Bevor er aber eines dieser Changesets erneut benutzt, muss er den OSM-Server "fragen", ob er dieses Changeset noch verwenden kann. Dazu fragt der Flächen-Wächter für alle Changesets nach, ob er diese noch verwendet darf (3). Alle Changesets, die er nicht mehr verwenden darf, löscht er von seiner Liste (4).
+
+Im nächsten Schritt (5) prüft der Flächen-Wächter, ob die neue Änderung in eines der Changesets passt, die er noch zur Verfügung hat. Passen bedeutet dabei, dass eine Changeset mit der neuen Änderung nur so groß wird, dass es die kleiner (oder gleich) als die erlaubte Größe bleibt.
+
+Wenn es so ein Changeset gibt, wird es benutzt um die neue Änderung darin zu speichern (7), (8). Wenn es so ein Changeset nicht gibt, fordert der Flächen-Wächter vom OSM-Server ein neues Changeset an (6).
+
+Bevor der Flächen-Wächter die neue Änderung in dem Changeset, das er nun ausgewählt hat, speichert und somit dem OSM-Server übergibt (8), speichert der Flächen-Wächter das Changeset mit seiner aktuellen Größe in seiner internen Liste von Changesets (7).
+
+
 
 ## Die geografische Größe eines Changesets
 
