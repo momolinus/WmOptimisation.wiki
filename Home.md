@@ -36,7 +36,7 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 
 Folgender Programmablaufplan stellt den Algorithmus dar, der als **"Flächen-Wächter"** implementiert ist.
 
-![Programmablaufplan des Flächen-Wächter-Algorithmus](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
+![Programmablaufplan des Flächen-Wächter-Algorithmus](https://https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
 Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/1.png?raw=true) wird die Wheelmap gestartet.
 
