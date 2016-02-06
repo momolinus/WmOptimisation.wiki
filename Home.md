@@ -36,7 +36,7 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 
 ![Programmablaufplan des Flächen-Wächter-Algorithmus](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
-Zu einem „unbestimmten“ Zeitpunkt (1) wird die Wheelmap – also das Wheelmap-Backend – gestartet.
+Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.2-doku/Wheelmap%20Optimisation/ressources/1.png) wird die Wheelmap – also das Wheelmap-Backend – gestartet.
 
 ## Die geografische Größe eines Changesets
 
