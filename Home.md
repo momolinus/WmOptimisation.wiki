@@ -38,9 +38,9 @@ Folgender Programmablaufplan stellt den Algorithmus dar, der als **"Flächen-Wä
 
 ![Programmablaufplan des Flächen-Wächter-Algorithmus](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
-Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/1.png?raw=true) wird die Wheelmap gestartet.
+Zu einem „unbestimmten“ Zeitpunkt ![Punkt 1 im PAB](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/1.png) wird die Wheelmap gestartet.
 
-Sobald eine User eine Änderung eines Wheelchair-Status macht - also die Wheelmap benutzt -, bekommt der Flächen-Wächter ein Nachricht (2). Der Flächen-Wächter hat immer eine Liste mit Changesets, die er benutzen kann, um neue Änderungen zu speichern. Bevor er aber eines dieser Changesets erneut benutzt, muss er den OSM-Server "fragen", ob er dieses Changeset noch verwenden kann. Dazu fragt der Flächen-Wächter für alle Changesets nach, ob er diese noch verwendet darf (3). Alle Changesets, die er nicht mehr verwenden darf, löscht er von seiner Liste (4).
+Sobald eine User eine Änderung eines Wheelchair-Status macht - also die Wheelmap benutzt -, bekommt der Flächen-Wächter ein Nachricht ![Punkt 2 im PAB](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/2.png)(2). Der Flächen-Wächter hat immer eine Liste mit Changesets, die er benutzen kann, um neue Änderungen zu speichern. Bevor er aber eines dieser Changesets erneut benutzt, muss er den OSM-Server "fragen", ob er dieses Changeset noch verwenden kann. Dazu fragt der Flächen-Wächter für alle Changesets nach, ob er diese noch verwendet darf (3). Alle Changesets, die er nicht mehr verwenden darf, löscht er von seiner Liste (4).
 
 Im nächsten Schritt (5) prüft der Flächen-Wächter, ob die neue Änderung in eines der Changesets passt, die er noch zur Verfügung hat. Passen bedeutet dabei, dass eine Changeset mit der neuen Änderung nur so groß wird, dass es die kleiner (oder gleich) als die erlaubte Größe bleibt.
 
