@@ -1,0 +1,1 @@
+[Ausgangssituation](https://github.com/momolinus/WmOptimisation/wiki/1.-Projektbeschreibung#ausgangssituation)
