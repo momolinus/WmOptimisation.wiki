@@ -1,5 +1,3 @@
-_(Seite ist in Arbeit)_
-
 # Projektbeschreibung
 
 Dieses Dokument beschreibt einen Algorithmus, der das Speichern von Änderungen, die [Wheelmap](http://wheelmap.org)-Benutzer machen, verbessern soll. Verbessern bedeutet dabei, dass diese Änderungen eine kleinere geografische Größe haben.
