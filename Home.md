@@ -37,7 +37,7 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 
 ## Flächen-Wächter-Algorithmus
 
-Folgender Programmablaufplan stellt den Algorithmus dar, der als **"Flächen-Wächter"** implementiert ist. Dabei wird auch immer auf die konkreten Klassen (Sourcecode) verwiesen.
+Folgender Programmablaufplan stellt den Algorithmus dar, der als **"Flächen-Wächter"** implementiert ist. Dabei wird auch immer auf die Zeile im Sourcecode verwiesen.
 
 ![Programmablaufplan des Flächen-Wächter-Algorithmus](https://github.com/momolinus/WmOptimisation/blob/master/Wheelmap%20Optimisation/ressources/Programmablaufplan.png)
 
