@@ -32,6 +32,7 @@ Betrachtet werden nur die Changesets, die eine Fläche > 0 haben, da es bei dies
 |:--- | ---:| ---:| ---:| ---:| ---:|
 | Anzahl Changesets | 258 | 2750 | 2529 | 1819 | 43 |
 | durchschnittliche Fläche der Changesets | 4.798549e+02 | 4.649216e-07 | 1.172182e-05 |  0.0001408914 | 1.202933e-04 |
+| Verhältnis der Flächen (ca.) | 1000000000 | 1 | 25 |  300 | 260 |
 | durchschnittliche Anzahl von Changes pro Changeset | 49.2 | 2.9 | 4.5 | 6.8 | 50.0 |
 
 ## Flächen-Wächter-Algorithmus
