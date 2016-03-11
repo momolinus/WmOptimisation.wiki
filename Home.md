@@ -58,3 +58,5 @@ Damit ein Changeset klein bleibt, muss geprüft werden, wie groß die größte K
 ## Ergebnis als Grafik
 
 Folgende Grafik stellt obige Ergebnisse in einem Diagramm dar. Die Y-Achse stellt die durchschnittliche Anzahl von Änderungen pro Changeset dar- Die X-Achse stellt die Summe der Changesets dar. Die Quadrate stellen die durchschnittliche Fläche eines Changeset dar. Eine Ausnahme ist dabei der "Mapper wheelchair_visitor", weil dessen durchschnittliche Größe der Changesets 1000000000x so groß ist, wie das durchschnittliche Changeset des "Mappers area_guard 0.00146°".
+
+![Ergebnisse als Grafik](https://raw.githubusercontent.com/momolinus/WmOptimisation/v2.3-doc-improvement/Wheelmap%20Optimisation/ressources/Result-as-Image.png)
