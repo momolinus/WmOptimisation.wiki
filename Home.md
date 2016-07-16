@@ -4,6 +4,8 @@ Dieses Dokument beschreibt einen Algorithmus, der das Speichern von Änderungen,
 
 Um dieses Dokument gut verstehen zu können, ist es vorteilhaft, wenn man die [Wheelmap](http://wheelmap.org) und [OpenStreetMap](http://www.openstreetmap.org)(OSM) kennt und mit grundlegenden Informatik-Themen, wie beispielsweise Programmablaufpläne oder einer Programmiersprache, vertraut ist.
 
+[Hier gibt es ein Video über die Prolematik.](https://youtu.be/RHw3pyhws7Y)
+
 ## Ausgangssituation
 
 Die [Wheelmap](http://wheelmap.org) ermöglicht es jedem, den [wheelchair tag](http://wiki.openstreetmap.org/wiki/DE:Key:wheelchair) in OSM zu bearbeiten. Diese Bearbeitung wird als Änderungen in der OSM-Datenbank gespeichert. Das Speichern übernimmt das „Wheelmap-Backend“. Dazu fordert es von dem OSM-Server ein **„Changeset“** an. Ein Changeset dient dem OSM-Server als Zusammenfassung von mehreren Änderung. Der OSM-Server speichert nur eine eingeschränkte Menge von Änderungen in einem Changeset. Zusätzlich verwendet der OSM-Server ein Changeset auch nur eine bestimmte Zeit lang. Sobald er ein Changeset nicht mehr verwenden kann, „schließt“ er dieses Changeset. Danach bekommt das Wheelmap-Backend ein neues Changeset, wenn es wieder eine Änderung speichern will.
