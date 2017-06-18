@@ -4,7 +4,7 @@ Dieses Dokument beschreibt einen Algorithmus, der das Speichern von Änderungen,
 
 Um dieses Dokument gut verstehen zu können, ist es vorteilhaft, wenn man die [Wheelmap](http://wheelmap.org) und [OpenStreetMap](http://www.openstreetmap.org)(OSM) kennt und mit grundlegenden Informatik-Themen, wie beispielsweise Programmablaufpläne oder einer Programmiersprache, vertraut ist.
 
-[Hier gibt es ein Video über die Prolematik.](https://youtu.be/RHw3pyhws7Y)
+[Hier gibt es ein Video über die Problematik.](https://youtu.be/RHw3pyhws7Y)
 
 ## Ausgangssituation
 
